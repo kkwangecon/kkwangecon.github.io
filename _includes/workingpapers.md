@@ -2,26 +2,6 @@
 
 <h2 style="margin: 30px 0px 10px;">Research</h2>
 
-<h3 class="theme">Mobility and Connected Cities</h3>
-<ul>
-<li class="paper">
-  <span class="paper-title">Urban Commuting: Travel Aversion and Location Adaptability</span>
-  <span class="paper-meta">with <a class="coauthor" href="https://yizhengu.com/">Yizhen Gu</a>, <a class="coauthor" href="https://zhiwang2013brownecon.weebly.com/">Zhi Wang</a> and <a class="coauthor" href="https://en.gsm.pku.edu.cn/faculty/zhangq/">Qinghua Zhang</a></span>
-  <span class="paper-links"><span class="pending">PDF</span> &nbsp; <button type="button" class="abs-toggle" data-target="abs-commuting">Abstract</button></span>
-  <div class="abstract" id="abs-commuting" hidden><p>We disentangle two fundamental parameters underlying workers&rsquo; residence and workplace choices that shape urban commuting profiles: travel aversion and location adaptability. Using a quantitative spatial model that integrates travel mode and residence-workplace location choices, and a dataset of nearly 5 million bilateral routes across more than 200 Chinese cities, we find that both parameters vary substantially across cities. Travel aversion correlates with environmental factors, while location adaptability relates to the spatial organization of jobs and housing. A quantitative example of Shanghai suggests distinct general equilibrium implications of these two parameters. These findings point to micro-foundations for the commuting patterns that distinguish cities from one another.</p></div>
-</li>
-<li class="paper">
-  <span class="paper-title">Transit Access and Labor Market Efficiency: Evidence from Mobile Phone Data</span>
-  <span class="paper-meta">with <a class="coauthor" href="https://www.ifpri.org/profile/yanyan-liu/">Yanyan Liu</a>, <a class="coauthor" href="https://www.qiwuecon.com/">Qi Wu</a> and <a class="coauthor" href="https://sites.google.com/site/jianhuanxuhome/home">Jianhuan Xu</a></span>
-  <span class="paper-links"><span class="pending">PDF</span> &nbsp; <button type="button" class="abs-toggle" data-target="abs-transit">Abstract</button></span>
-  <div class="abstract" id="abs-transit" hidden><p>On-the-job search puts employed workers in competition with the unemployed for the same vacancies, and it accounts for a comparable share of hires. We ask how a new subway changes a city&rsquo;s matching efficiency when both groups are searching. Our setting is a northern provincial capital in China opening its first metro lines. A route-planning algorithm that switches the new lines on and off yields the metro-induced change in travel time between every pair of urban blocks. Deidentified cell phone records for roughly half a million residents provide monthly employment histories, including the origin and destination workplace of every job change. Blocks receiving larger time savings record higher employment and lower unemployment, with more entries into and fewer exits from employment, and more workers moving to a new workplace; matches between two blocks fall steeply with the commuting time between them, for unemployed and employed searchers alike. Embedding these estimates in a spatial search-and-matching model in which both types apply across the city and every application adds to the queue at the vacancy it reaches, we find that transit raises matching efficiency mainly by letting employed workers move to better-located jobs. Those moves in turn change the competition unemployed applicants face at every vacancy, and the resulting gains are spread unevenly across the city&rsquo;s neighborhoods.</p></div>
-</li>
-<li class="paper">
-  <span class="paper-title">Moving to Consumption Opportunities</span>
-  <span class="paper-meta">with <a class="coauthor" href="https://www.guojunhe.com/">Guojun He</a> and <a class="coauthor" href="https://www.hkubs.hku.hk/people/ningxi-song/">Ningxi Song</a></span>
-</li>
-</ul>
-
 <h3 class="theme">Climate and Sustainable Cities</h3>
 <ul>
 <li class="paper">
@@ -49,6 +29,26 @@
 </li>
 <li class="paper">
   <span class="paper-title">Valuing Urban Sunshine</span>
+</li>
+</ul>
+
+<h3 class="theme">Mobility and Connected Cities</h3>
+<ul>
+<li class="paper">
+  <span class="paper-title">Urban Commuting: Travel Aversion and Location Adaptability</span>
+  <span class="paper-meta">with <a class="coauthor" href="https://yizhengu.com/">Yizhen Gu</a>, <a class="coauthor" href="https://zhiwang2013brownecon.weebly.com/">Zhi Wang</a> and <a class="coauthor" href="https://en.gsm.pku.edu.cn/faculty/zhangq/">Qinghua Zhang</a></span>
+  <span class="paper-links"><span class="pending">PDF</span> &nbsp; <button type="button" class="abs-toggle" data-target="abs-commuting">Abstract</button></span>
+  <div class="abstract" id="abs-commuting" hidden><p>We disentangle two fundamental parameters underlying workers&rsquo; residence and workplace choices that shape urban commuting profiles: travel aversion and location adaptability. Using a quantitative spatial model that integrates travel mode and residence-workplace location choices, and a dataset of nearly 5 million bilateral routes across more than 200 Chinese cities, we find that both parameters vary substantially across cities. Travel aversion correlates with environmental factors, while location adaptability relates to the spatial organization of jobs and housing. A quantitative example of Shanghai suggests distinct general equilibrium implications of these two parameters. These findings point to micro-foundations for the commuting patterns that distinguish cities from one another.</p></div>
+</li>
+<li class="paper">
+  <span class="paper-title">Transit Access and Labor Market Efficiency: Evidence from Mobile Phone Data</span>
+  <span class="paper-meta">with <a class="coauthor" href="https://www.ifpri.org/profile/yanyan-liu/">Yanyan Liu</a>, <a class="coauthor" href="https://www.qiwuecon.com/">Qi Wu</a> and <a class="coauthor" href="https://sites.google.com/site/jianhuanxuhome/home">Jianhuan Xu</a></span>
+  <span class="paper-links"><span class="pending">PDF</span> &nbsp; <button type="button" class="abs-toggle" data-target="abs-transit">Abstract</button></span>
+  <div class="abstract" id="abs-transit" hidden><p>On-the-job search puts employed workers in competition with the unemployed for the same vacancies, and it accounts for a comparable share of hires. We ask how a new subway changes a city&rsquo;s matching efficiency when both groups are searching. Our setting is a northern provincial capital in China opening its first metro lines. A route-planning algorithm that switches the new lines on and off yields the metro-induced change in travel time between every pair of urban blocks. Deidentified cell phone records for roughly half a million residents provide monthly employment histories, including the origin and destination workplace of every job change. Blocks receiving larger time savings record higher employment and lower unemployment, with more entries into and fewer exits from employment, and more workers moving to a new workplace; matches between two blocks fall steeply with the commuting time between them, for unemployed and employed searchers alike. Embedding these estimates in a spatial search-and-matching model in which both types apply across the city and every application adds to the queue at the vacancy it reaches, we find that transit raises matching efficiency mainly by letting employed workers move to better-located jobs. Those moves in turn change the competition unemployed applicants face at every vacancy, and the resulting gains are spread unevenly across the city&rsquo;s neighborhoods.</p></div>
+</li>
+<li class="paper">
+  <span class="paper-title">Moving to Consumption Opportunities</span>
+  <span class="paper-meta">with <a class="coauthor" href="https://www.guojunhe.com/">Guojun He</a> and <a class="coauthor" href="https://www.hkubs.hku.hk/people/ningxi-song/">Ningxi Song</a></span>
 </li>
 </ul>
 
