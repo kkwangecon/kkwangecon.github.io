@@ -273,7 +273,10 @@ h3.theme {
   font-weight: 700;
 }
 .paper-links {
-  display: block;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 20px;
   margin-top: 4px;
   font-family: "IBM Plex Mono", ui-monospace, monospace;
   font-size: 11px;
@@ -281,8 +284,16 @@ h3.theme {
 }
 
 .paper-links .pending {
+  font: inherit;
+  letter-spacing: inherit;
   color: var(--muted);
+  -webkit-text-fill-color: currentColor;
+  background: none;
+  border: 0;
   border-bottom: 1px dashed var(--rule);
+  padding: 0;
+  opacity: 1;
+  cursor: default;
 }
 
 .paper-links .pdf-link,
@@ -450,6 +461,8 @@ section > p {
   grid-template-columns: .93fr 1fr 1.11fr 1.07fr;
   margin: 0 0 11px;
 }
+.paper-stats.stats-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.paper-stats.stats-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .paper-stats > div {
   display: flex;
   flex-direction: column-reverse;
@@ -480,7 +493,33 @@ section > p {
 @media screen and (max-width: 640px) {
   .paper-methods { padding: 14px; }
   .paper-stats { grid-template-columns: 1fr 1fr; row-gap: 13px; }
-  .paper-stats > div:nth-child(3) { padding-left: 0; border-left: none; }
+  .paper-stats:not(.stats-3) > div:nth-child(3) { padding-left: 0; border-left: none; }
   .paper-stats dd { font-size: 22px; }
-  .paper-links .methods-toggle, .paper-links .abs-toggle { padding-top: 4px; padding-bottom: 3px; }
+  .paper-links .methods-toggle,
+  .paper-links .abs-toggle,
+  .paper-links .pdf-link,
+  .paper-links .pending { padding-top: 4px; padding-bottom: 3px; }
 }
+@media screen and (max-width: 510px) {
+  .paper-links { column-gap: clamp(11px, 4vw, 18px); }
+  .paper-stats.stats-3 { grid-template-columns: 1fr; row-gap: 0; }
+  .paper-stats.stats-3 > div {
+    flex-direction: row-reverse;
+    align-items: baseline;
+    justify-content: flex-end;
+    padding: 3px 0;
+    border-left: 0;
+  }
+  .paper-stats.stats-3 dd { flex: 0 0 45%; font-size: 19px; }
+  .paper-stats.stats-3 dt { min-width: 0; }
+}
+@media screen and (max-width: 370px) {
+  .paper-methods { padding-inline: 11px; }
+  .paper-stats > div + div { padding-left: 10px; }
+  .paper-stats dd { font-size: 19px; }
+  .paper-stats dt { font-size: 13px; }
+  .method-tags span { padding-inline: 5px; }
+}
+.paper-methods .paper-stats + h4 { margin-top: 17px; }
+.paper-methods .method-tags:last-child { margin-bottom: 0; }
+#methods-transit .method-tags span { padding-inline: 5px; }
