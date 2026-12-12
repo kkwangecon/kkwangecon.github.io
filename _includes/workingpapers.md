@@ -13,11 +13,32 @@
      target="_blank"
      rel="noopener noreferrer">PDF</a>
   &nbsp;
-  <button type="button"
-          class="abs-toggle"
-          data-target="abs-microclimate">Abstract</button>
+  <button type="button" class="abs-toggle" data-target="abs-microclimate"
+          aria-controls="abs-microclimate" aria-expanded="false">Abstract</button>
+  &nbsp;
+  <button type="button" class="methods-toggle" id="toggle-methods-microclimate"
+          aria-controls="methods-microclimate" aria-expanded="false">Data &amp; Methods</button>
 </span>
   <div class="abstract" id="abs-microclimate" hidden><p>The economic consequences of climate change are typically studied at aggregate spatial scales, such as countries or cities. This paper studies within-city climate variation, or microclimate, and shows that it has important economic effects. Using satellite temperature data at 1&nbsp;km resolution matched to transaction records from 89,040 restaurants in a major Chinese city, we estimate that a day of localized heat above 30&deg;C reduces weekly restaurant revenue by roughly 6%, driven primarily by changes in consumer behavior rather than supply-side adjustments. To study how consumers adapt, we estimate a discrete choice model of restaurant demand incorporating microclimate amenities, travel costs, and prices. Consumers respond to local heat by shifting dining trips toward restaurants in cooler, greener areas, with an estimated willingness to pay of about $0.17 per meal for a 1&deg;C reduction in dining-location temperature. Counterfactual simulations show that existing urban green infrastructure contributes approximately $0.5 billion in annual restaurant revenue citywide. Our results demonstrate that microclimate is an economically important source of urban business risk and that urban ecological infrastructure provides substantial returns as a vehicle for climate adaptation.</p></div>
+  <div class="paper-methods" id="methods-microclimate" role="region"
+       aria-labelledby="toggle-methods-microclimate" hidden>
+    <h4>Data</h4>
+    <dl class="paper-stats">
+      <div><dt>Transactions</dt><dd>2.1 billion</dd></div>
+      <div><dt>Restaurants</dt><dd>150,000+</dd></div>
+      <div><dt>Restaurant photos</dt><dd>300,000+</dd></div>
+      <div><dt>Satellite resolution</dt><dd>1 km</dd></div>
+    </dl>
+    <p>Our main sample links transactions at 89,040 of these restaurants to daily satellite measurements of land surface temperature.</p>
+    <h4>Methods</h4>
+    <div class="method-tags">
+      <span>Computer vision</span>
+      <span>Supervised learning</span>
+      <span>HDBSCAN</span>
+      <span>Discrete choice modeling</span>
+    </div>
+    <p>We use photos to distinguish street-front restaurants from those in malls and to detect air conditioners and fans. We map green spaces from municipal park plans and cluster past visits to identify diners&rsquo; usual dining areas. Our choice model estimates how much diners would pay for a 1&deg;C drop in temperature at their destination.</p>
+  </div>
 </li>
 <li class="paper">
   <span class="paper-title">Pollution Information and Public Participation</span>
@@ -71,12 +92,27 @@
 </ul>
 
 <script>
-document.querySelectorAll('.abs-toggle').forEach(function (btn) {
-  btn.addEventListener('click', function () {
-    var box = document.getElementById(btn.getAttribute('data-target'));
-    var opening = box.hidden;
-    box.hidden = !opening;
-    btn.textContent = opening ? 'Hide abstract' : 'Abstract';
+document.querySelectorAll('.paper-links').forEach(function (links) {
+  var buttons = links.querySelectorAll('.abs-toggle, .methods-toggle');
+  function select(active) {
+    buttons.forEach(function (button) {
+      var id = button.getAttribute('aria-controls') || button.dataset.target;
+      var panel = document.getElementById(id);
+      if (!panel) return;
+      var open = active === button;
+      panel.hidden = !open;
+      button.setAttribute('aria-controls', id);
+      button.setAttribute('aria-expanded', String(open));
+      if (button.classList.contains('abs-toggle')) {
+        button.textContent = open ? 'Hide abstract' : 'Abstract';
+      }
+    });
+  }
+  select(null);
+  buttons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      select(button.getAttribute('aria-expanded') === 'true' ? null : button);
+    });
   });
 });
 </script>
